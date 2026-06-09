@@ -1,0 +1,10 @@
+node_modules
+.git
+.github
+.env
+.env.*
+*.log
+blobs/models
+manifests
+README.md
+AGENTS.md

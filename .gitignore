@@ -1,0 +1,16 @@
+# Local artifact downloads (see blobs/README.md)
+blobs/models/**/*
+!blobs/models/**/.gitkeep
+blobs/configs/**/*
+!blobs/configs/**/.gitkeep
+
+# Node (when app code is added)
+node_modules/
+dist/
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
